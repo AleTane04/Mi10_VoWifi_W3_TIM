@@ -1,0 +1,20 @@
+# Firmware e profili del modem: proprietari, non si pubblicano
+*.mbn
+*.img
+*.tgz
+*.tar
+*.7z
+
+# Backup del modem: contengono IMEI e calibrazione del singolo telefono
+*.qcn
+*.xqcn
+backup/
+efs_backup/
+
+# Registri: contengono IMSI, ICCID e numeri di telefono
+logcat*
+*.log
+
+# File generati dagli script
+dist/
+*.zip

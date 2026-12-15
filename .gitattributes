@@ -1,0 +1,10 @@
+# I file che finiscono sul telefono devono avere la fine riga Unix (LF),
+# anche se il repository viene clonato su Windows.
+*.sh             text eol=lf
+*.prop           text eol=lf
+update-binary    text eol=lf
+updater-script   text eol=lf
+*.md             text eol=lf
+# Gli script PowerShell restano in formato Windows.
+*.ps1            text eol=crlf
+*.png            binary
